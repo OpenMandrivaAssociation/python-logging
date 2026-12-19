@@ -5,7 +5,7 @@ Name:		python-%{oname}
 Summary:	Fast Python module for rational numbers
 
 Version:	0.4.9.6
-Release:	6
+Release:	7
 Source0:	http://www.red-dove.com/%{dname}.tar.gz
 License:	MIT
 Group:		Development/Python
